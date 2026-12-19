@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title">
+  <title id="title">GitHub Pages website illustration</title>
+  <defs>
+    <linearGradient id="g" x2="1" y2="1"><stop stop-color="#0F766E"/><stop offset="1" stop-color="#1B2A6B"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <rect x="100" y="75" width="600" height="350" rx="16" fill="#fff"/>
+  <path d="M116 75h568a16 16 0 0 1 16 16v40H100V91a16 16 0 0 1 16-16" fill="#E1E6F4"/>
+  <g fill="#1B2A6B" opacity=".4"><circle cx="126" cy="103" r="5"/><circle cx="144" cy="103" r="5"/><circle cx="162" cy="103" r="5"/></g>
+  <rect x="200" y="90" width="443" height="26" rx="5" fill="#fff"/>
+  <text x="215" y="108" fill="#1B2A6B" font-family="Arial, sans-serif" font-size="14">bsse23011.github.io</text>
+  <text x="400" y="222" text-anchor="middle" fill="#1B2A6B" font-family="monospace" font-size="54" font-weight="700">&lt;Hi&gt;</text>
+  <rect x="360" y="249" width="80" height="5" rx="2.5" fill="#F5A623"/>
+  <text x="400" y="307" text-anchor="middle" fill="#1B2A6B" font-family="Arial, sans-serif" font-size="24" font-weight="700">GitHub Pages</text>
+  <text x="400" y="341" text-anchor="middle" fill="#526078" font-family="Arial, sans-serif" font-size="16">An HTML page. A public repository. A live website.</text>
+</svg>

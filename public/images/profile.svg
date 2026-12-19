@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">Shahzaman Durrani</title>
+  <desc id="desc">A personalized SD monogram in navy and orange.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#1B2A6B"/>
+      <stop offset="1" stop-color="#2B3F9E"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#background)"/>
+  <circle cx="200" cy="200" r="153" fill="none" stroke="#F5A623" stroke-width="2" opacity=".7"/>
+  <circle cx="200" cy="200" r="135" fill="none" stroke="#fff" opacity=".15"/>
+  <text x="200" y="228" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="116" font-weight="700" letter-spacing="-5">SD</text>
+  <rect x="172" y="258" width="56" height="5" rx="2.5" fill="#F5A623"/>
+</svg>
